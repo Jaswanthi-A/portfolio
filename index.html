@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaswanthi Adla | Analytics Engineer</title>
+  <meta name="description" content="Jaswanthi Adla, analytics engineer and data analyst. SQL, Python, dbt, Snowflake, and Power BI.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="#top" class="logo" aria-label="Back to top">JA</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Jaswanthi Adla</p>
+    <h1>Analytics <em>Engineer.</em></h1>
+    <p class="tagline">SQL, Python, dbt, and Power BI. I turn messy business data into decisions people act on.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">Explore work</a>
+      <a class="btn" href="assets/Jaswanthi_Adla_Resume.pdf" download>Resume</a>
+      <a class="btn" href="#contact">Let's talk</a>
+    </div>
+  </div>
+  <figure class="video-frame">
+    <video id="intro" src="assets/Jaswanthi_Intro_Final.mp4" poster="assets/poster.jpg"
+           autoplay muted loop playsinline></video>
+    <button id="sound" class="sound-toggle" type="button">Unmute</button>
+  </figure>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about">
+    <img src="assets/jaswanthi.jpg" alt="Jaswanthi Adla smiling in a gallery">
+    <div>
+      <h2 class="heading">About <em>me.</em></h2>
+      <p>I'm an analytics engineer and data analyst with more than three years of experience. I build SQL data models, Python ETL pipelines, and Power BI reporting that help teams make decisions.</p>
+      <p>I recently completed my MS in Business Analytics at the University of North Texas (2025). My churn analysis project found a $1.67M revenue problem and projected $275K in recovery through targeted retention. I also have experience in regulatory compliance research and explaining findings to executive stakeholders.</p>
+      <p class="muted">Based in Frisco, TX. Open to relocation across the US.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <h2 class="heading">Skills <em>in six families.</em></h2>
+  <p class="muted">Hover a tile to see it. Pick a family to filter.</p>
+  <div class="filters" role="group" aria-label="Filter skills">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="languages">Languages</button>
+    <button class="chip" data-filter="data">Data &amp; Modeling</button>
+    <button class="chip" data-filter="bi">BI &amp; Visualization</button>
+    <button class="chip" data-filter="ml">Machine Learning</button>
+    <button class="chip" data-filter="cloud">Cloud &amp; DevOps</button>
+  </div>
+  <div class="tiles" id="tiles">
+    <div class="tile dark" data-family="languages"><span class="sym">SQL</span><small>PostgreSQL, T-SQL, MySQL</small></div>
+    <div class="tile dark" data-family="languages"><span class="sym">Py</span><small>Pandas, NumPy</small></div>
+    <div class="tile dark" data-family="languages"><span class="sym">R</span><small>Statistical analysis</small></div>
+    <div class="tile dark" data-family="data"><span class="sym">dbt</span><small>Models, tests, snapshots</small></div>
+    <div class="tile dark" data-family="data"><span class="sym">SF</span><small>Snowflake</small></div>
+    <div class="tile dark" data-family="data"><span class="sym">ETL</span><small>Pipelines, validation</small></div>
+    <div class="tile dark" data-family="bi"><span class="sym">PB</span><small>Power BI</small></div>
+    <div class="tile dark" data-family="bi"><span class="sym">Tb</span><small>Tableau</small></div>
+    <div class="tile dark" data-family="bi"><span class="sym">Xl</span><small>Advanced Excel</small></div>
+    <div class="tile dark" data-family="ml"><span class="sym">ML</span><small>Scikit-learn, XGBoost</small></div>
+    <div class="tile dark" data-family="ml"><span class="sym">SH</span><small>SHAP explainability</small></div>
+    <div class="tile dark" data-family="cloud"><span class="sym">Gh</span><small>Git, GitHub Actions</small></div>
+    <div class="tile dark" data-family="cloud"><span class="sym">Az</span><small>Azure, AWS</small></div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section" id="achievements">
+  <h2 class="heading">Proud <em>moments.</em></h2>
+  <div class="cards">
+    <article class="card"><p class="big">$1.67M</p><h3>Churn revenue quantified</h3><p>Found the revenue problem in a 7,043-customer telecom dataset and projected $275K in recovery.</p></article>
+    <article class="card"><p class="big">99%</p><h3>Data accuracy</h3><p>Maintained accuracy in BI reporting through SQL validation checks at Viral Fission.</p></article>
+    <article class="card"><p class="big">30%</p><h3>Less manual analysis</h3><p>Cut manual analysis time through ETL automation and Python scripts.</p></article>
+    <article class="card"><p class="big">36+</p><h3>Automated data tests</h3><p>dbt tests on the churn project, covering keys, nulls, relationships, and custom checks.</p></article>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <h2 class="heading">Selected <em>work.</em></h2>
+  <div class="projects">
+    <article class="project featured">
+      <p class="tag">Flagship project</p>
+      <h3>Customer Churn Analytics</h3>
+      <p class="muted">dbt, Snowflake, PostgreSQL, Python, Scikit-learn, XGBoost, SHAP, Power BI</p>
+      <ul>
+        <li>Normalized a flat CSV into a 5-table PostgreSQL schema and wrote analytical SQL with CTEs and window functions.</li>
+        <li>Found that one segment (month-to-month, fiber) holds 72% of the $1.67M annual churn revenue.</li>
+        <li>Logistic Regression reached 0.839 ROC-AUC with 80% recall on churners, and I used SHAP to explain predictions.</li>
+        <li>Published a live dashboard with an action list of 2,266 high-risk customers.</li>
+      </ul>
+      <a class="btn" href="https://github.com/Jaswanthi-A/churn-analysis" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+    <article class="project">
+      <p class="tag">Social media analytics</p>
+      <h3>Sentiment Analysis Dashboard</h3>
+      <p class="muted">Python, Tableau, NLP, Scikit-learn</p>
+      <p>Led a team of 5 analyzing 700+ posts across Twitter, Facebook, and Instagram. Logistic Regression and SVM classifiers reached 85% accuracy.</p>
+    </article>
+    <article class="project">
+      <p class="tag">Public sector data</p>
+      <h3>NYC Certification Analysis</h3>
+      <p class="muted">Power BI, SQL, Python</p>
+      <p>Analyzed 5.6 million+ certification records and built dashboards tracking expirations and vacancy-to-certified ratios across 20+ agencies.</p>
+    </article>
+    <article class="project">
+      <p class="tag">AI data quality</p>
+      <h3>Audio Data Annotation</h3>
+      <p class="muted">Uber AI Solutions</p>
+      <p>Labeled multilingual audio for speech recognition and conversational AI, and ran QA on speaker IDs, timestamps, and emotion tags.</p>
+    </article>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <h2 class="heading">Work <em>experience.</em></h2>
+  <ol class="timeline">
+    <li>
+      <p class="dates">July 2025 – May 2026 · Remote</p>
+      <h3>Data Analyst, Community Dreams Foundation</h3>
+      <p>Built registration and licensing documentation for 8+ Texas and Ohio industries, and consolidated state requirements into unified references on fees, timelines, and renewals.</p>
+    </li>
+    <li>
+      <p class="dates">Aug 2022 – July 2023 · Hyderabad, India</p>
+      <h3>Business Data Analyst, Viral Fission</h3>
+      <p>Built automated ETL workflows and Power BI and Tableau dashboards for campaign ROI and KPIs, and analyzed 100,000+ monthly API traffic records.</p>
+    </li>
+    <li>
+      <p class="dates">May 2021 – Nov 2021 · Hyderabad, India</p>
+      <h3>Data Analyst Intern, Viral Fission</h3>
+      <p>Cleaned and preprocessed 50,000+ records, wrote SQL for reporting, and cut manual effort by 25% with Python scripts.</p>
+    </li>
+  </ol>
+  <h3 class="sub">Education</h3>
+  <ul class="edu">
+    <li><strong>MS in Business Analytics</strong>, University of North Texas, Denton, TX (Aug 2023 – May 2025)</li>
+    <li><strong>Bachelor of Business Administration</strong>, Hindi Mahavidyalaya, India (Aug 2019 – May 2022)</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <h2 class="heading">Let's <em>talk.</em></h2>
+  <p>Open to analytics engineering and data analyst roles. The best way to reach me is email or LinkedIn.</p>
+  <div class="actions">
+    <a class="btn primary" href="mailto:jaswanthi100900@gmail.com">jaswanthi100900@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/jaswanthi-a-4054301b2/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Jaswanthi-A" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <p class="muted">+1 (940) 424-8844</p>
+</section>
+
+<footer class="footer">© 2026 Jaswanthi Adla</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
